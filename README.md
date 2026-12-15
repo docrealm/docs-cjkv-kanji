@@ -227,3 +227,4 @@
 - https://www.natubunko.net/mame/mame01.html#kotoba
 - https://x0213.org/
 - https://wiki.suikawiki.org/n/人名漢字許容字体表
+- https://github.com/adobe-type-tools/Adobe-Japan1
